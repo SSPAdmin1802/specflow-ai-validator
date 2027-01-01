@@ -1,4 +1,5 @@
 # SpecFlow AI Validator
+[![CI](https://github.com/SSPAdmin1802/specflow-ai-validator/actions/workflows/ci.yml/badge.svg)](https://github.com/SSPAdmin1802/specflow-ai-validator/actions/workflows/ci.yml)
 
 A deterministic **Node.js, TypeScript, and PostgreSQL** backend gateway that validates LLM-generated workflow configurations before they can touch production systems.
 
